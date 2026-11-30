@@ -24,7 +24,7 @@ Windows x64 | Completely free | No subscriptions
 Multi-Matter Pro is a free Windows utility designed
 to simplify preparing multiple removable drives.
 
-### Free Edition Features
+### Pro Features
 
 - Batch format USB drives, SD cards and microSD cards.
 - Copy selected files to multiple drives.
@@ -35,7 +35,7 @@ to simplify preparing multiple removable drives.
 - Safely eject completed devices.
 - Export JSON and CSV reports.
 
-### Install Multi-Matter Free V1.0.1ation
+### Download and Install Multi-Matter Pro
 
 1. Download the latest stable Pro ZIP from the link above.
 2. Download SHA256SUMS.txt from the same release.
