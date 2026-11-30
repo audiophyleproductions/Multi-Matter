@@ -1,36 +1,81 @@
 <div align="center">
 
-# Multi-Matter
-### Removable Drive Batch Formatter
+# Multi-Matter Pro
 
-**Because formatting 40 USB drives one at a time is nobody's idea of a good time.**
+### Free Windows USB & SD Card Management
 
-[**Download Multi-Matter V1.0.1**](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1) · [Report a bug](https://github.com/audiophyleproductions/Multi-Matter/issues) · [Licence](LICENSE)
+**Format. Copy. SHA-256 Verify. Safely Eject.**
+
+Prepare multiple USB drives and SD cards in one job.
+
+**[DOWNLOAD MULTI-MATTER PRO V1.0.0](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0)**
+
+Windows x64 | Completely free | No subscriptions
+
+[Pro Source and Documentation](https://github.com/audiophyleproductions/Multi-Matter/tree/multi-matter-pro-stable/pro) |
+[Report a Bug](https://github.com/audiophyleproductions/Multi-Matter/issues)
 
 </div>
 
 ---
 
-<!-- MULTI-MATTER PRO PROMO START -->
-## New: Multi-Matter Pro v1.0.0 - free Windows utility
+## Why Multi-Matter Pro?
 
-**Format. Copy. SHA-256 verify. Safely eject. Multiple drives. One job.**
+Multi-Matter Pro is a free Windows utility designed
+to simplify preparing multiple removable drives.
 
-[**Download Multi-Matter Pro v1.0.0 (Windows x64)**](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0) | [Pro source and documentation](https://github.com/audiophyleproductions/Multi-Matter/tree/multi-matter-pro-stable/pro) | [Download the lightweight Free formatter v1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)
+### Free Edition Features
 
-Multi-Matter Pro supports independent or combined formatting, file duplication, SHA-256 file verification, per-device progress, optional safe eject and JSON/CSV job reports. It's free for personal and internal business use under a proprietary, source-available licence; it is **not** open-source software.
+- Batch format USB drives, SD cards and microSD cards.
+- Copy selected files to multiple drives.
+- Verify copied files using SHA-256.
+- Combine formatting, copying and verification.
+- Process multiple drives concurrently.
+- Monitor individual drive progress and results.
+- Safely eject completed devices.
+- Export JSON and CSV reports.
 
-**Installation notice:** The downloadable Pro executable is not signed by a publicly trusted certificate. Windows may show a SmartScreen unknown-publisher warning. Verify the official download and its published SHA-256 checksum, scan it using your security software, and never bypass an actual malware detection. Formatting permanently erases selected data; check your target drives and keep backups.
-<!-- MULTI-MATTER PRO PROMO END -->
+### Install Multi-Matter Free V1.0.1ation
+
+1. Download the latest stable Pro ZIP from the link above.
+2. Download SHA256SUMS.txt from the same release.
+3. Verify the ZIP checksum using PowerShell.
+4. Extract the entire ZIP.
+5. Launch MultiMatterPro.exe.
+6. Approve Windows UAC if appropriate.
+
+**Windows SmartScreen notice:** The application is
+currently unsigned. Windows may show an unverified
+publisher warning. Verify the official download and
+scan it before running. Never bypass a malware detection.
+
+**Important:** Formatting permanently erases data.
+Always check selected drives and maintain backups.
+
+Multi-Matter Pro is free for personal and internal
+business use under its proprietary free-use licence.
 
 ---
-## Meet Multi-Matter
+
+## Multi-Matter Free V1.0.1 - Lightweight Edition
+
+Want just the original batch formatter?
+
+**[Download Multi-Matter Free V1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)**
+
+The original Free edition is still available for users
+who only need straightforward removable-drive formatting.
+
+The following sections document this lightweight edition.
+
+---
+## About the Original Multi-Matter Free Edition
 
 A pile of USB sticks? A handful of SD cards? Multi-Matter makes repetitive removable-media formatting a much less repetitive job. Choose your drives, choose the file system, give them a common label, and format in a batch—using one straightforward Windows interface.
 
 No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool that does the job.
 
-## Download and install
+## Install Multi-Matter Free V1.0.1
 
 1. Open the [V1.0.1 release page](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1).
 2. Under **Assets**, download `Multi-Matter_Setup_1.0.1.exe` (if listed).
@@ -39,7 +84,7 @@ No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool
 
 > **Important:** Formatting erases existing files on selected volumes. Always check drive letters and capacities and back up anything important first. Test unfamiliar devices with expendable media. The installer is currently unsigned and Windows SmartScreen may warn about an unrecognised application.
 
-## Features
+## Free Edition Features
 
 - **Batch formatting:** Select multiple removable volumes in one go.
 - **USB, SD and microSD:** Detects eligible volumes that Windows classifies as removable, including cards connected through compatible internal readers.
@@ -51,7 +96,7 @@ No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool
 - **Optional completion sound:** Enable or disable it, save the preference and use **Test Sound** without formatting anything.
 - **Simple desktop UI:** Charcoal-and-orange native C# WPF application.
 
-## How to use
+## Using the Free Edition
 
 1. Insert your removable USB drives or SD/microSD cards.
 2. Launch Multi-Matter and check each displayed letter, label and capacity.
@@ -74,7 +119,7 @@ Use **Play sound when batch finishes** to enable or disable the notification. Cl
 
 The public source repository does not include the privately supplied completion audio. Redistribution of an embedded sound requires the appropriate rights. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Build from source
+## Building the Free Edition from Source
 
 Install a compatible .NET SDK (the project targets .NET 8), then run in the repository root:
 
@@ -97,7 +142,7 @@ Multi-Matter is a free, independently developed Windows utility.
 
 The current GitHub installer is not digitally signed with a commercial code-signing certificate. Consequently, Windows SmartScreen may display an unfamiliar-application warning, and User Account Control may identify the publisher as unknown.
 
-Always download Multi-Matter from the [official GitHub Releases page](https://github.com/audiophyleproductions/Multi-Matter/releases/latest).
+Always download Multi-Matter from the [official GitHub Releases page](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1).
 
 A SHA-256 checksum is provided with each release to help verify the integrity of the downloaded installer. Verify the checksum against the value published in the official release before installing.
 
