@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>MultiMatterPro</AssemblyName>
+    <RootNamespace>MultiMatter.Pro.App</RootNamespace>
+    <Version>1.0.0-rc4</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <Company>Patrick Tiley</Company>
+    <Authors>Patrick Tiley</Authors>
+    <Product>Multi-Matter Pro</Product>
+    <ApplicationIcon>Assets\MultiMatterPro.ico</ApplicationIcon>
+    <Copyright>Copyright © 2026 Patrick Tiley. All rights reserved.</Copyright>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\ProMediaMark.png" />
+    <Resource Include="Assets\MultiMatterPro.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Management" Version="10.0.0" />
+    <ProjectReference Include="..\MultiMatter.Pro.Core\MultiMatter.Pro.Core.csproj" />
+  </ItemGroup>
+</Project>

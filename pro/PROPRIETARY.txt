@@ -1,0 +1,12 @@
+Multi-Matter Pro — PRIVATE COMMERCIAL DEVELOPMENT MATERIAL
+Copyright (c) 2026 Patrick Tiley. All rights reserved.
+
+All rights reserved. No public redistribution, sublicensing, publication of
+source code or use of these private Pro additions without the owner's consent.
+
+This development bundle is NOT a retail end-user licence. Prepare and review a
+separate commercial EULA and privacy statement before Microsoft Store release.
+
+The Multi-Matter Free v1.0.1 reference code is originally published by the
+same owner under the Multi-Matter Software Licence v1.0. Preserve applicable
+original notices and third-party attribution when importing assets or code.

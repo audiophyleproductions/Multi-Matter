@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v2">
+    <security><requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+      <!-- Phase 1: same admin model as Free; review split-process model before Store release. -->
+      <requestedExecutionLevel level="requireAdministrator" uiAccess="false" />
+    </requestedPrivileges></security>
+  </trustInfo>
+  <application xmlns="urn:schemas-microsoft-com:asm.v3">
+    <windowsSettings xmlns:ws1="http://schemas.microsoft.com/SMI/2005/WindowsSettings"
+                     xmlns:ws2="http://schemas.microsoft.com/SMI/2016/WindowsSettings">
+      <!-- Legacy fallback for Windows versions predating the 2016 DPI manifest schema. -->
+      <ws1:dpiAware>true/pm</ws1:dpiAware>
+      <!-- Per-monitor v2 for modern Windows. Do not replace with a system-DPI-only setting. -->
+      <ws2:dpiAwareness>PerMonitorV2</ws2:dpiAwareness>
+    </windowsSettings>
+  </application>
+</assembly>

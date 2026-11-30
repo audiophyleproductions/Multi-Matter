@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/MultiMatter.Pro.Core/MultiMatter.Pro.Core.csproj" />
+  <Project Path="src/MultiMatter.Pro.Core.Tests/MultiMatter.Pro.Core.Tests.csproj" />
+  <Project Path="src/MultiMatter.Pro.App/MultiMatter.Pro.App.csproj" />
+</Solution>

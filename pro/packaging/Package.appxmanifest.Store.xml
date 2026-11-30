@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Multi-Matter Pro RC1: reserved Microsoft Partner Center identity. Store submission requires certification and restricted-capability approval. -->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap10 rescap">
+  <Identity Name="PatrickTiley.Multi-MatterPro"
+            Publisher="CN=FF1B8465-DEDC-4581-9F9C-306E885817EE"
+            Version="1.0.0.0" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>Multi-Matter Pro</DisplayName>
+    <PublisherDisplayName>Patrick Tiley</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.19041.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Resources><Resource Language="en-us" /></Resources>
+  <Applications>
+    <Application Id="ProApp" Executable="MultiMatterPro.exe"
+       uap10:RuntimeBehavior="packagedClassicApp" uap10:TrustLevel="mediumIL">
+      <uap:VisualElements DisplayName="Multi-Matter Pro"
+        Description="Batch removable media management"
+        BackgroundColor="#101722"
+        Square150x150Logo="Assets\Square150x150Logo.png"
+        Square44x44Logo="Assets\Square44x44Logo.png" />
+    </Application>
+  </Applications>
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+    <!-- This build currently starts elevated for formatting.
+         allowElevation is restricted and subject to Microsoft's advance approval.
+         This manifest is a candidate; not proof of approval or installability. -->
+    <rescap:Capability Name="allowElevation" />
+  </Capabilities>
+</Package>
