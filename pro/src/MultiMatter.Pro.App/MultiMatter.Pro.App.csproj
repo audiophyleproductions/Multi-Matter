@@ -8,14 +8,14 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>MultiMatterPro</AssemblyName>
     <RootNamespace>MultiMatter.Pro.App</RootNamespace>
-    <Version>1.0.0-rc4</Version>
+    <Version>1.0.0</Version>
     <FileVersion>1.0.0.0</FileVersion>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <Company>Patrick Tiley</Company>
     <Authors>Patrick Tiley</Authors>
     <Product>Multi-Matter Pro</Product>
     <ApplicationIcon>Assets\MultiMatterPro.ico</ApplicationIcon>
-    <Copyright>Copyright © 2026 Patrick Tiley. All rights reserved.</Copyright>
+    <Copyright>Copyright Â© 2026 Patrick Tiley. All rights reserved.</Copyright>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <SelfContained>true</SelfContained>

@@ -1,68 +1,55 @@
-# Multi-Matter Pro — v1.0.0 RC4 (free development preview)
+# Multi-Matter Pro — v1.0.0 (free stable release)
 
-**Batch-format. Copy. SHA-256 verify. Safely eject.** Multi-Matter Pro is a free-to-use, source-available Windows x64 utility by Patrick Tiley, with proprietary redistribution restrictions.
+**Batch-format. Copy. SHA-256 verify. Safely eject.** Multi-Matter Pro is a free-to-use, source-available Windows x64 utility developed by Patrick Tiley. Use is permitted under the proprietary [free-use licence](FREE-USE-LICENCE.md); this is **not** an open-source licence.
 
 ## Download
 
-Get the **Pro RC4** prerelease from the [official GitHub release](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0-rc4). Download `Multi-Matter-Pro-v1.0.0-RC4-win-x64.zip` and `SHA256SUMS.txt`.
+Download the stable ZIP and its `SHA256SUMS.txt` from [Multi-Matter Pro v1.0.0](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0). The original Multi-Matter Free v1.0.1 remains independently available.
 
-Multi-Matter Free V1.0.1 remains available separately.
+## Features
 
-## Install and verify the download
+- Format-only, copy-only, verification-only and combined format → copy → SHA-256 verify workflows.
+- Removable USB, SD and microSD support through compatible readers.
+- Concurrent processing with per-device progress, error reporting and cancellation.
+- Optional safe eject after successful stages.
+- JSON/CSV job reports and DPI-aware WPF interface.
 
-1. Download the ZIP from the official GitHub release linked above. Do not download repackaged copies from other sites.
-2. Open PowerShell in the folder containing the ZIP and run:
+## Installation and verification
+
+1. Download **both** `Multi-Matter-Pro-v1.0.0-win-x64.zip` and `SHA256SUMS.txt` from the official release.
+2. Run this from the folder containing the ZIP:
 
    ```powershell
-   Get-FileHash '.\Multi-Matter-Pro-v1.0.0-RC4-win-x64.zip' -Algorithm SHA256
+   Get-FileHash '.\Multi-Matter-Pro-v1.0.0-win-x64.zip' -Algorithm SHA256
    ```
 
-3. Compare the full hash with `SHA256SUMS.txt` from the **same release**. For the original published RC4 asset, the expected ZIP hash is:
+3. Compare the hash against `SHA256SUMS.txt` from the **same release**. If they differ, do not run it. A matching hash confirms the downloaded archive matches the published archive, but does not alone prove the application is safe.
+4. Extract the **entire** ZIP to a local folder; leave its DLLs beside `MultiMatterPro.exe`.
+5. Scan the files with Windows Security or your existing antivirus. Run `MultiMatterPro.exe` and approve Windows UAC only if you want to run the storage-management application.
 
-   `ED749629C5924FD6F01DB26BF80F51637F85AD81A504B9A45ECD90E4F8F8AEE5`
+### Windows SmartScreen — unverified publisher
 
-   If the hash does not match, do **not** run the program; download it again from the official release and report the discrepancy.
-4. Extract the **entire** ZIP to a folder. Keep the supporting files alongside `MultiMatterPro.exe`.
-5. Scan the extracted files with Windows Security or your preferred antivirus. Run `MultiMatterPro.exe` and approve the normal Windows User Account Control (UAC) request only if you intend to use its storage-management functions.
+This release is not signed with a publicly trusted code-signing certificate. Windows may display **“Windows protected your PC”** or **“Unknown Publisher”** even for legitimate newly distributed applications. This warning is **neither proof of malware nor proof of safety**.
 
-### Windows SmartScreen / unverified publisher notice
+If Windows shows an *unrecognized app* warning, review the publisher and file details, verify the official GitHub download and SHA-256 checksum, and scan the application. Only if you trust the file and understand the risks may you choose **More info → Run anyway**, when Windows offers it. **Never bypass an explicit Trojan/malware warning, restore quarantined malicious files or disable Defender/SmartScreen.** Report a specific detection through [GitHub Issues](https://github.com/audiophyleproductions/Multi-Matter/issues).
 
-Multi-Matter Pro RC4 is **not digitally signed with a publicly trusted code-signing certificate**. Windows may show a blue **“Windows protected your PC”** Microsoft Defender SmartScreen / unrecognized-app warning or identify the **publisher as unknown**. This can happen with a legitimate, newly distributed unsigned application and is **not, by itself, proof of malware or proof of safety**.
+### Storage safety
 
-If you encounter the standard *unrecognized app* warning, first confirm the download came from this repository, its SHA-256 hash matches the published checksum, and the antivirus scan reports no threat. If you understand the risk and trust the file, you may select **More info** and then **Run anyway** if Windows offers that option. Do not disable SmartScreen, Microsoft Defender, or other security protections.
+**Formatting permanently destroys data on selected volumes.** Back up important data, check the target drives carefully and approve only the operations you intended. Administrative privileges are required. Although the maintainer reports that local physical-device testing of all major RC4 workflows passed before this stable build, testing cannot guarantee compatibility with every storage device or Windows configuration.
 
-**If Windows Security identifies an actual threat** (such as a Trojan, malware detection, quarantine or blocked malicious file), **do not override or restore it**. Stop and [report the exact detection](https://github.com/audiophyleproductions/Multi-Matter/issues), including the detection name and file hash. Hash verification proves file integrity relative to this release; it does not prove the software is safe.
+## Build from source
 
-> **Administrator and data warning:** Multi-Matter Pro requests administrator privileges. Formatting permanently erases data on selected storage volumes. RC4 is a development preview: use only expendable media with backed-up contents.
-
-## Features in RC4
-
-- Independent or combined format, copy and SHA-256 verification stages.
-- User-selected target drives; support for removable USB and SD/microSD media through compatible readers.
-- Multiple-drive processing with per-drive progress, cancellation and errors.
-- Optional safe eject after successful job stages.
-- JSON and CSV operation reports.
-- Per-monitor-V2 DPI support in the app manifest.
-
-## Important prerelease limitations
-
-RC4 passed 27 simulated-drive regression tests in the documented development workflow; **complete physical-drive acceptance tests are still required** before a stable release. Use only expendable removable storage with backed-up data. Formatting permanently erases selected volumes.
-
-The portable executable requires Windows x64. It is not Microsoft Store certified. This release is provided for development evaluation, not production-critical formatting jobs.
-
-## Building from source
-
-Requires the .NET 10 SDK on Windows. In the `pro` folder:
+Requires the .NET 10 SDK on Windows. From `pro`:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Pro.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-Pro-GitHub-Release.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-Pro-Stable-Release.ps1
 ```
 
-The portable ZIP and `SHA256SUMS.txt` are generated in `artifacts\github-release`. The MSIX packaging scripts remain for local development and Store experimentation; they are not the public distribution channel for this prerelease.
+The portable ZIP and checksum file are generated under `artifacts\github-release-stable`. MSIX files are **not** the official GitHub distribution format for this release.
 
 ## Ownership and licence
 
-Copyright © 2026 Patrick Tiley. Free personal and internal business use of the unmodified application is permitted by [FREE-USE-LICENCE.md](FREE-USE-LICENCE.md). Public source visibility does **not** permit resale, redistribution, sublicensing or commercial reuse of code or branding without written permission. See the licence for details.
+© 2026 Patrick Tiley. The unmodified executable is free for personal and internal business use under [FREE-USE-LICENCE.md](FREE-USE-LICENCE.md). Resale, redistribution and commercial reuse of source code or branding are restricted without written permission. Third-party software retains its own licence terms.
 
-Report issues through the [repository's GitHub Issues page](https://github.com/audiophyleproductions/Multi-Matter/issues).
+Report bugs and compatibility issues via [GitHub Issues](https://github.com/audiophyleproductions/Multi-Matter/issues).

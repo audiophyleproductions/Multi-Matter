@@ -1,11 +1,7 @@
-Multi-Matter Pro — Free RC4 Development Preview
+Multi-Matter Pro v1.0.0 — FREE TO USE, PROPRIETARY SOFTWARE
 Copyright (c) 2026 Patrick Tiley. All rights reserved.
 
-This project is publicly viewable, and the official RC4 build is free to use.
-The terms granting permission to download and use the software, while restricting
-redistribution, resale and commercial exploitation of the code, are in
-FREE-USE-LICENCE.md. This is a proprietary, source-available project and is not
-licensed under an OSI-approved open-source licence.
-
-The separate Multi-Matter Free edition remains under its existing licence.
-Third-party component notices and rights remain applicable.
+The official compiled Multi-Matter Pro application is free to use under
+FREE-USE-LICENCE.md. The code is publicly visible but not open-source licensed.
+Unauthorised redistribution, resale or commercial exploitation remain restricted.
+Multi-Matter Free is separately licensed. Third-party licences remain applicable.
