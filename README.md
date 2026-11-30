@@ -57,25 +57,25 @@ business use under its proprietary free-use licence.
 
 ---
 
-## Multi-Matter Free V1.0.1 - Lightweight Edition
+## Multi-Matter Lite V1.0.1 - Lightweight Edition
 
 Want just the original batch formatter?
 
-**[Download Multi-Matter Free V1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)**
+**[Download Multi-Matter Lite V1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)**
 
-The original Free edition is still available for users
+The original Lite edition is still available for users
 who only need straightforward removable-drive formatting.
 
 The following sections document this lightweight edition.
 
 ---
-## About the Original Multi-Matter Free Edition
+## About the Original Multi-Matter Lite Edition
 
 A pile of USB sticks? A handful of SD cards? Multi-Matter makes repetitive removable-media formatting a much less repetitive job. Choose your drives, choose the file system, give them a common label, and format in a batch—using one straightforward Windows interface.
 
 No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool that does the job.
 
-## Install Multi-Matter Free V1.0.1
+## Install Multi-Matter Lite V1.0.1
 
 1. Open the [V1.0.1 release page](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1).
 2. Under **Assets**, download `Multi-Matter_Setup_1.0.1.exe` (if listed).
@@ -84,7 +84,7 @@ No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool
 
 > **Important:** Formatting erases existing files on selected volumes. Always check drive letters and capacities and back up anything important first. Test unfamiliar devices with expendable media. The installer is currently unsigned and Windows SmartScreen may warn about an unrecognised application.
 
-## Free Edition Features
+## Lite Edition Features
 
 - **Batch formatting:** Select multiple removable volumes in one go.
 - **USB, SD and microSD:** Detects eligible volumes that Windows classifies as removable, including cards connected through compatible internal readers.
@@ -96,7 +96,7 @@ No command-line gymnastics, subscriptions or accounts. Just a purpose-built tool
 - **Optional completion sound:** Enable or disable it, save the preference and use **Test Sound** without formatting anything.
 - **Simple desktop UI:** Charcoal-and-orange native C# WPF application.
 
-## Using the Free Edition
+## Using Multi-Matter Lite
 
 1. Insert your removable USB drives or SD/microSD cards.
 2. Launch Multi-Matter and check each displayed letter, label and capacity.
@@ -119,7 +119,7 @@ Use **Play sound when batch finishes** to enable or disable the notification. Cl
 
 The public source repository does not include the privately supplied completion audio. Redistribution of an embedded sound requires the appropriate rights. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## Building the Free Edition from Source
+## Building Multi-Matter Lite from Source
 
 Install a compatible .NET SDK (the project targets .NET 8), then run in the repository root:
 
