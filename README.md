@@ -11,6 +11,19 @@
 
 ---
 
+<!-- MULTI-MATTER PRO PROMO START -->
+## New: Multi-Matter Pro v1.0.0 â€” free Windows utility
+
+**Format. Copy. SHA-256 verify. Safely eject. Multiple drives. One job.**
+
+[**Download Multi-Matter Pro v1.0.0 (Windows x64)**](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0) Â· [Pro source and documentation](https://github.com/audiophyleproductions/Multi-Matter/tree/multi-matter-pro-stable/pro) Â· [Download the lightweight Free formatter v1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)
+
+Multi-Matter Pro supports independent or combined formatting, file duplication, SHA-256 file verification, per-device progress, optional safe eject and JSON/CSV job reports. It's free for personal and internal business use under a proprietary, source-available licence; it is **not** open-source software.
+
+**Installation notice:** The downloadable Pro executable is not signed by a publicly trusted certificate. Windows may show a SmartScreen unknown-publisher warning. Verify the official download and its published SHA-256 checksum, scan it using your security software, and never bypass an actual malware detection. Formatting permanently erases selected data; check your target drives and keep backups.
+<!-- MULTI-MATTER PRO PROMO END -->
+
+---
 ## Meet Multi-Matter
 
 A pile of USB sticks? A handful of SD cards? Multi-Matter makes repetitive removable-media formatting a much less repetitive job. Choose your drives, choose the file system, give them a common label, and format in a batch—using one straightforward Windows interface.
