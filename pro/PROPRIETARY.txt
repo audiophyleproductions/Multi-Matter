@@ -1,12 +1,11 @@
-Multi-Matter Pro — PRIVATE COMMERCIAL DEVELOPMENT MATERIAL
+Multi-Matter Pro — Free RC4 Development Preview
 Copyright (c) 2026 Patrick Tiley. All rights reserved.
 
-All rights reserved. No public redistribution, sublicensing, publication of
-source code or use of these private Pro additions without the owner's consent.
+This project is publicly viewable, and the official RC4 build is free to use.
+The terms granting permission to download and use the software, while restricting
+redistribution, resale and commercial exploitation of the code, are in
+FREE-USE-LICENCE.md. This is a proprietary, source-available project and is not
+licensed under an OSI-approved open-source licence.
 
-This development bundle is NOT a retail end-user licence. Prepare and review a
-separate commercial EULA and privacy statement before Microsoft Store release.
-
-The Multi-Matter Free v1.0.1 reference code is originally published by the
-same owner under the Multi-Matter Software Licence v1.0. Preserve applicable
-original notices and third-party attribution when importing assets or code.
+The separate Multi-Matter Free edition remains under its existing licence.
+Third-party component notices and rights remain applicable.

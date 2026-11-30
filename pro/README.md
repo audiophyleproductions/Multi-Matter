@@ -1,43 +1,41 @@
-# Multi-Matter Pro V1.0.0 RC4 — DPI diagnostic release candidate
+# Multi-Matter Pro — v1.0.0 RC4 (free development preview)
 
-This package makes **one deliberate application change** from RC3: `app.manifest` declares both `PerMonitorV2` (modern Windows) and the legacy `true/pm` DPI fallback. The storage engine, copy/verify/eject handling, UI/branding and reserved Pro MSIX identity are unchanged.
+**Batch-format. Copy. SHA-256 verify. Safely eject.** Multi-Matter Pro is a free-to-use, source-available Windows x64 utility by Patrick Tiley, with proprietary redistribution restrictions.
 
-RC3 has already passed 27 automated regression tests and the six user acceptance checks. The Windows App Certification Kit reported **PASSED WITH WARNINGS**, including a DPI-awareness warning. The existing RC3 manifest *already* declared `PerMonitorV2`; the warning alone does **not** prove the running process is DPI-unaware. RC4 therefore provides `Test-Dpi-Awareness.ps1` to inspect the **actual embedded executable manifest** and query the **running process**.
+## Download
 
-## Windows steps
+Get the newest **Pro** prerelease from the [official GitHub Releases page](https://github.com/audiophyleproductions/Multi-Matter/releases). Choose the release tagged `pro-v1.0.0-rc4`, then download the portable Windows ZIP and `SHA256SUMS.txt`.
 
-From an elevated PowerShell in this extracted folder:
+Multi-Matter Free V1.0.1 remains available separately.
+
+## Features in RC4
+
+- Independent or combined format, copy and SHA-256 verification stages.
+- User-selected target drives; support for removable USB and SD/microSD media through compatible readers.
+- Multiple-drive processing with per-drive progress, cancellation and errors.
+- Optional safe eject after successful job stages.
+- JSON and CSV operation reports.
+- Per-monitor-V2 DPI support in the app manifest.
+
+## Important prerelease limitations
+
+RC4 passed 27 simulated-drive regression tests in the documented development workflow; **physical-drive acceptance tests are still required** before a stable release. Use only expendable removable storage with backed-up data. Formatting permanently erases selected volumes.
+
+The portable executable requires Windows x64 and normal Windows administrator approval. It is not commercially code-signed or Microsoft Store certified; Windows may warn that the publisher is unknown. Do not disable security safeguards or trust unfamiliar certificates. Verify the official download checksum.
+
+## Building from source
+
+Requires the .NET 10 SDK on Windows. In this folder:
 
 ```powershell
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Pro.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\packaging\Build-Pro-MSIX.ps1
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Test-Dpi-Awareness.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build-Pro-GitHub-Release.ps1
 ```
 
-At this stage the script should show **both** `PerMonitorV2` and `true/pm` in the **embedded executable**. The runtime DPI check is optional until Pro is running.
+The portable ZIP and SHA256SUMS.txt will be generated in `artifacts\github-release`. The MSIX packaging scripts remain for local development and Store experimentation; they are not the public distribution channel for this prerelease.
 
-Only if build and diagnostics pass, locally sign the *test copy*:
+## Ownership and licence
 
-```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\packaging\Sign-Local-Test-MSIX.ps1
-```
+Copyright © 2026 Patrick Tiley. Free personal and internal business use of the unmodified application is permitted by [FREE-USE-LICENCE.md](FREE-USE-LICENCE.md). Public source visibility does **not** permit resale, redistribution, sublicensing or commercial reuse of code or branding without written permission. See the licence for details.
 
-Close Pro, then replace the existing Pro test installation with the signed RC4 package. **This leaves Free untouched**, but uninstalls the previous Pro build (same package version):
-
-```powershell
-Get-AppxPackage -Name 'PatrickTiley.Multi-MatterPro' | Remove-AppxPackage
-Add-AppxPackage -Path '.\artifacts\MultiMatterPro_1.0.0.0_x64_TEST_SIGNED.msix'
-```
-
-Launch Pro from Start, rerun `Test-Dpi-Awareness.ps1`, and verify that the process reports `Per-monitor aware`. Then run WACK against `PatrickTiley.Multi-MatterPro`. If the WACK DPI warning persists *despite* the embedded manifest and runtime results, record it as a tooling discrepancy rather than downgrading the app to system awareness solely to remove a warning.
-
-## WACK blocked-executables finding
-
-The reported **optional** Windows-S-mode blocked-executables test flagged API imports inside packaged runtime/WPF libraries (`WindowsBase.dll`, etc.). This does not establish that Pro itself executes arbitrary external programs, nor does it guarantee Microsoft Store approval. Test/review the app's actual subprocess usage and document Windows S-mode support accurately; do not delete framework assemblies at random.
-
-## Release blockers independent of DPI
-
-- Restricted `allowElevation` capability has **not** been approved by Microsoft merely because WACK passes.
-- RC4's new embedded manifest and packaged-app operation must be validated on Windows.
-- Public production MSIX should not contain unnecessary PDBs; review trimming/debug symbol packaging separately.
-- Maintain private Pro-only source, packaging and app identity; do not publish code to Free.
+Report issues through the repository's GitHub Issues page. RC4 is provided for development evaluation, not production-critical formatting jobs.
