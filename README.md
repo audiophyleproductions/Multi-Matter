@@ -12,11 +12,11 @@
 ---
 
 <!-- MULTI-MATTER PRO PROMO START -->
-## New: Multi-Matter Pro v1.0.0 â€” free Windows utility
+## New: Multi-Matter Pro v1.0.0 - free Windows utility
 
 **Format. Copy. SHA-256 verify. Safely eject. Multiple drives. One job.**
 
-[**Download Multi-Matter Pro v1.0.0 (Windows x64)**](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0) Â· [Pro source and documentation](https://github.com/audiophyleproductions/Multi-Matter/tree/multi-matter-pro-stable/pro) Â· [Download the lightweight Free formatter v1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)
+[**Download Multi-Matter Pro v1.0.0 (Windows x64)**](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/pro-v1.0.0) | [Pro source and documentation](https://github.com/audiophyleproductions/Multi-Matter/tree/multi-matter-pro-stable/pro) | [Download the lightweight Free formatter v1.0.1](https://github.com/audiophyleproductions/Multi-Matter/releases/tag/v1.0.1)
 
 Multi-Matter Pro supports independent or combined formatting, file duplication, SHA-256 file verification, per-device progress, optional safe eject and JSON/CSV job reports. It's free for personal and internal business use under a proprietary, source-available licence; it is **not** open-source software.
 
